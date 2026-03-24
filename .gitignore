@@ -1,0 +1,6 @@
+diabetes_risk_prediction_executed.ipynb
+diabetes_risk_prediction_backup.ipynb
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
